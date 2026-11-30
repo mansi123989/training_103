@@ -47,5 +47,4 @@ AI-Resume-Screening-Job-Market-Analytics/
 │── pages/
 ```
 
-## 👩‍💻 Author
-**Manpreet Kaur**
+
