@@ -1,20 +1,51 @@
-# 20-Day Data Analytics Notes
 
-This folder contains one Markdown note file for each day of the 20-day Data Analytics learning roadmap.
+# 🤖 AI Resume Screening & Job Market Analytics
 
-## How to use
-1. Start with Day 01 and follow the sequence.
-2. Read the concepts and study the examples.
-3. Complete the practice task at the end of each file.
-4. Run the SQL and Python examples in your own database or notebook environment.
-5. Keep a separate file for your answers, observations, and project work.
+## 📌 Description
+AI Resume Screening & Job Market Analytics is a data analytics and machine learning project that helps users analyze resumes, calculate ATS scores, identify skill gaps, recommend suitable jobs, predict salaries, and explore job market trends through interactive dashboards.
 
-## Topics covered
-- Days 01–05: Data Analytics foundations and Excel
-- Days 06–10: SQL fundamentals through advanced SQL
-- Days 11–13: Python and NumPy
-- Days 14–17: Pandas, data cleaning, EDA, and visualization
-- Days 18–19: Power BI and DAX
-- Day 20: End-to-end analytics project
+## 🚀 Features
+- 📄 Resume Analysis
+- 🎯 ATS Score Calculator
+- 🧠 Skill Gap Analysis
+- 💼 Job Recommendation
+- 📊 Salary Analytics Dashboard
+- 💰 Salary Prediction (Machine Learning)
+- 💡 Resume Improvement Suggestions
 
-Files are in Markdown (`.md`) format and can be opened in VS Code, Notepad, or any Markdown editor.
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Scikit-learn
+- Joblib
+
+## 📂 Datasets
+- Resume Dataset
+- Data Analyst Jobs Dataset
+- Data Science Salary Dataset
+
+## ▶️ Installation
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## 📁 Project Structure
+
+```
+AI-Resume-Screening-Job-Market-Analytics/
+│── app.py
+│── requirements.txt
+│── README.md
+│── salary_prediction_model.pkl
+│── data/
+│── pages/
+```
+
+## 👩‍💻 Author
+**Manpreet Kaur**
